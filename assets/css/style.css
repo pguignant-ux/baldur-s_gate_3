@@ -14,6 +14,14 @@ body {
 
 }
 
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+}
+
 nav {
     background-color: rgba(28, 27, 27, 0.692);
     padding: 20px 50px 20px 0;
@@ -50,18 +58,26 @@ nav img {
 }
 
 .video {
-    position: absolute;
-    z-index: -1;
-    top: 0;
-    left: 0;
-    margin: 0;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
 
+}
+
+.video video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
 }
 
 .btn_2 {
     display: flex;
     align-items: flex-end;
     border-color: burlywood;
+    margin-bottom: 5rem;
 }
 
 
