@@ -1,0 +1,74 @@
+@font-face {
+    font-family: Gothica;
+    src: url(../fonts/Gothic_A1/GothicA1-Regular.ttf);
+}
+
+@font-face {
+    font-family: Medieval;
+    src: url(../fonts/MedievalSharp/MedievalSharp-Regular.ttf);
+}
+
+body {
+    font-family: Medieval;
+    margin: 0;
+
+}
+
+nav {
+    background-color: rgba(28, 27, 27, 0.692);
+    padding: 20px 50px 20px 0;
+}
+
+nav img {
+    display: flex;
+    position: absolute;
+    top: 0;
+    left: 50px;
+    justify-content: flex-start;
+    width: 10%;
+}
+
+.nav_link {
+    display: flex;
+    gap: 15px;
+    flex-direction: row;
+    justify-content: right;
+    align-items: center;
+}
+
+.nav_link a {
+    color: burlywood;
+    text-decoration: none;
+}
+
+.btn_1 {
+    padding: 8px 15px 8px 15px;
+    background-color: burlywood;
+    color: black;
+    border-radius: 5px;
+    font-size: x-small;
+}
+
+.video {
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    margin: 0;
+
+}
+
+.btn_2 {
+    display: flex;
+    align-items: flex-end;
+    border-color: burlywood;
+}
+
+
+
+.container {
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
