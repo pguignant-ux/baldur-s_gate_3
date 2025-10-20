@@ -12,6 +12,10 @@ body {
     font-family: Medieval;
     margin: 0;
 
+    background-image: url("../img/smoke-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 
 header {
@@ -23,7 +27,7 @@ header {
 }
 
 nav {
-    background-color: rgba(28, 27, 27, 0.692);
+    background-color: rgba(10, 10, 10, 0.692);
     padding: 20px 50px 20px 0;
 }
 
@@ -36,12 +40,26 @@ nav img {
     width: 10%;
 }
 
+.container {
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
 .nav_link {
     display: flex;
     gap: 15px;
     flex-direction: row;
     justify-content: right;
     align-items: center;
+}
+
+.nav_link ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
 }
 
 .nav_link a {
@@ -73,6 +91,7 @@ nav img {
     object-fit: cover;
     position: absolute;
     z-index: -1;
+
 }
 
 .btn_2 {
@@ -103,11 +122,189 @@ nav img {
 
 }
 
+/* SECTION AWARDS */
+
+#awards {
+    padding: 3rem 0;
+}
+
+.awards {
+    border: 1px solid burlywood;
+    display: flex;
+    justify-content: flex-end;
+    border-radius: 25px;
 
 
-.container {
+}
+
+.awards-logos img {
+    gap: 15px;
+    left: 15%;
+    max-width: 20%;
+
+}
+
+.awards-content {
+    display: flex;
+    flex-direction: column;
+    padding: 2%;
+    font-family: Gothica;
+
+}
+
+.awards-content p {
+    color: white;
+    margin: 0;
+}
+
+.awards-content h2 {
+    color: burlywood;
+    margin: 0;
+    font-size: 2.5rem;
+
+}
+
+/*races*/
+
+.container2 {
+    display: flex;
+    flex-direction: column;
     width: 100%;
     max-width: 1080px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0 20px
+}
+
+.selection_races {
+    display: flex;
+    gap: 50px;
+}
+
+.race_choix {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+
+    border: 1px solid burlywood;
+    background-image: url(../img/races-bg.jpg);
+    border-radius: 25px;
+    box-shadow: 0 0 0 0;
+
+    width: 65%;
+    gap: 35px;
+    padding: 40px;
+}
+
+.race_choix :hover {
+    scale: 1.2;
+}
+
+/* race infos*/
+.races_infos {
+    border: 1px solid rgb(248, 1, 1);
+}
+
+.race_choix img {
+    width: 25%;
+}
+
+
+
+/*race info*/
+.races_infos {
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+
+    border: 1px solid burlywood;
+    background-image: url(../img/smoke-bg.jpg);
+    border-radius: 25px;
+    box-shadow: 0 0 0 0;
+
+    width: 65%;
+    gap: 35px;
+    padding: 40px;
+}
+
+.race_item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.race_item img {
+    width: 25%;
+}
+
+.text p,
+h2 {
+    color: burlywood;
+    font-family: Gothica;
+}
+
+.text h2 {
+    text-align: center;
+    text-decoration: underline white;
+}
+
+.text p {
+    border-bottom: 1px solid burlywood;
+    font-size: 0.9rem;
+}
+
+
+
+@media (max-width:900px) {
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 20px;
+
+    }
+
+    .nav_link {
+        display: none;
+    }
+
+    .video {
+        position: absolute;
+        top: 20%;
+        left: 0;
+        z-index: -1;
+        width: 100%;
+        block-size: auto;
+    }
+
+    .btn_2 {
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+        margin-bottom: 0;
+    }
+
+    .smoke img {
+        display: flex;
+        position: fixed;
+        top: 50% left:0;
+        z-index: -2;
+    }
+
+    .carte {
+        width: 55%;
+    }
+
+
+    .foot {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        align-items: center;
+
+
+    }
 }
