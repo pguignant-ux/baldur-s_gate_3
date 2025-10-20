@@ -133,15 +133,12 @@ nav img {
     display: flex;
     justify-content: flex-end;
     border-radius: 25px;
-
-
 }
 
 .awards-logos img {
     gap: 15px;
     left: 15%;
     max-width: 20%;
-
 }
 
 .awards-content {
@@ -178,6 +175,7 @@ nav img {
 .selection_races {
     display: flex;
     gap: 50px;
+    margin-bottom: 50px;
 }
 
 .race_choix {
@@ -251,6 +249,37 @@ h2 {
 .text p {
     border-bottom: 1px solid burlywood;
     font-size: 0.9rem;
+}
+
+/* commercial*/
+
+.backround_buy {
+    background-image: url(../img/buy-now-background.jpg);
+}
+
+.jacket img {
+    width: 45%;
+}
+
+.edition {
+    display: flex;
+    justify-content: center;
+
+    gap: 25px;
+}
+
+.intitule {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+
+}
+
+.buy {
+    display: flex;
+    flex-direction: column;
+
 }
 
 
